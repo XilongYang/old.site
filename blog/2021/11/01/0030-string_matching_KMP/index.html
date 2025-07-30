@@ -6,28 +6,28 @@
     <meta name="keywords" content="Hexo Theme Keep">
     <meta name="description" content="Hexo Theme Keep">
     <meta name="author" content="Xilong Yang">
-    
+
     <title>
-        
+
             字符串匹配之KMP |
-        
+
         Xilong&#39;s Blog
     </title>
-    
-<link rel="stylesheet" href="/old.site/blog/css/style.css">
 
-    <link rel="shortcut icon" href="/old.site/blog/../res/favicon.ico">
-    
-<link rel="stylesheet" href="/old.site/blog/font/css/fontawesome.min.css">
+<link rel="stylesheet" href="/blog/css/style.css">
 
-    
-<link rel="stylesheet" href="/old.site/blog/font/css/regular.min.css">
+    <link rel="shortcut icon" href="/blog/../res/favicon.ico">
 
-    
-<link rel="stylesheet" href="/old.site/blog/font/css/solid.min.css">
+<link rel="stylesheet" href="/blog/font/css/fontawesome.min.css">
 
-    
-<link rel="stylesheet" href="/old.site/blog/font/css/brands.min.css">
+
+<link rel="stylesheet" href="/blog/font/css/regular.min.css">
+
+
+<link rel="stylesheet" href="/blog/font/css/solid.min.css">
+
+
+<link rel="stylesheet" href="/blog/font/css/brands.min.css">
 
     <script id="hexo-configurations">
     let KEEP = window.KEEP || {}
@@ -42,26 +42,26 @@
 
 <body>
 <div class="progress-bar-container">
-    
 
-    
+
+
 </div>
 
 
 <main class="page-container">
 
-    
+
 
     <div class="page-main-content">
 
         <div class="page-main-content-top">
-            
+
 <header class="header-wrapper">
 
     <div class="header-content">
         <div class="left">
-            
-            <a class="logo-title" href="/old.site/blog">
+
+            <a class="logo-title" href="/blog">
                Xilong&#39;s Blog
             </a>
         </div>
@@ -69,58 +69,58 @@
         <div class="right">
             <div class="pc">
                 <ul class="menu-list">
-                    
+
                         <li class="menu-item">
                             <a class=""
-                               href="/old.site/blog/"
+                               href="/blog/"
                             >
                                 HOME
                             </a>
                         </li>
-                    
+
                         <li class="menu-item">
                             <a class=""
-                               href="/old.site/blog/archives"
+                               href="/blog/archives"
                             >
                                 ARCHIVES
                             </a>
                         </li>
-                    
+
                         <li class="menu-item">
                             <a class=""
-                               href="/old.site/blog/categories"
+                               href="/blog/categories"
                             >
                                 CATEGORIES
                             </a>
                         </li>
-                    
+
                         <li class="menu-item">
                             <a class=""
-                               href="/old.site/blog/tags"
+                               href="/blog/tags"
                             >
                                 TAGS
                             </a>
                         </li>
-                    
+
                         <li class="menu-item">
                             <a class=""
-                               href="/old.site/blog/../"
+                               href="/blog/../"
                             >
                                 ABOUT
                             </a>
                         </li>
-                    
-                    
+
+
                         <li class="menu-item search search-popup-trigger">
                             <i class="fas fa-search"></i>
                         </li>
-                    
+
                 </ul>
             </div>
             <div class="mobile">
-                
+
                     <div class="icon-item search search-popup-trigger"><i class="fas fa-search"></i></div>
-                
+
                 <div class="icon-item menu-bar">
                     <div class="menu-bar-middle"></div>
                 </div>
@@ -130,32 +130,32 @@
 
     <div class="header-drawer">
         <ul class="drawer-menu-list">
-            
+
                 <li class="drawer-menu-item flex-center">
                     <a class=""
-                       href="/old.site/blog/">HOME</a>
+                       href="/blog/">HOME</a>
                 </li>
-            
+
                 <li class="drawer-menu-item flex-center">
                     <a class=""
-                       href="/old.site/blog/archives">ARCHIVES</a>
+                       href="/blog/archives">ARCHIVES</a>
                 </li>
-            
+
                 <li class="drawer-menu-item flex-center">
                     <a class=""
-                       href="/old.site/blog/categories">CATEGORIES</a>
+                       href="/blog/categories">CATEGORIES</a>
                 </li>
-            
+
                 <li class="drawer-menu-item flex-center">
                     <a class=""
-                       href="/old.site/blog/tags">TAGS</a>
+                       href="/blog/tags">TAGS</a>
                 </li>
-            
+
                 <li class="drawer-menu-item flex-center">
                     <a class=""
-                       href="/old.site/blog/../">ABOUT</a>
+                       href="/blog/../">ABOUT</a>
                 </li>
-            
+
         </ul>
     </div>
 
@@ -170,7 +170,7 @@
 
             <div class="main-content">
 
-                
+
                     <div class="fade-in-down-animation">
     <div class="post-page-container">
         <div class="article-content-container">
@@ -179,76 +179,76 @@
                 <span class="title-hover-animation">字符串匹配之KMP</span>
             </div>
 
-            
+
                 <div class="article-header">
-                  
+
                     <div class="info">
                         <div class="author">
                             <span class="name">Xilong Yang</span>
-                            
+
                         </div>
                         <div class="meta-info">
-                            
+
 <div class="article-meta-info">
     <span class="article-date article-meta-item">
-        
+
             <i class="fa-regular fa-calendar-plus"></i>&nbsp;
-        
+
         <span class="pc">2021-11-01 20:36:29</span>
         <span class="mobile">2021-11-01 20:36</span>
     </span>
-    
+
         <span class="article-update-date article-meta-item">
         <i class="fas fa-file-pen"></i>&nbsp;
         <span class="pc">2022-06-25 14:13:31</span>
     </span>
-    
-    
+
+
         <span class="article-categories article-meta-item">
             <i class="fas fa-folder"></i>&nbsp;
             <ul>
-                
+
                     <li>
-                        <a href="/old.site/blog/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/">数据结构和算法</a>&nbsp;
+                        <a href="/blog/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95/">数据结构和算法</a>&nbsp;
                     </li>
-                
+
             </ul>
         </span>
-    
-    
+
+
         <span class="article-tags article-meta-item">
             <i class="fas fa-tags"></i>&nbsp;
             <ul>
-                
+
                     <li>
-                        <a href="/old.site/blog/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2/">字符串</a>&nbsp;
+                        <a href="/blog/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2/">字符串</a>&nbsp;
                     </li>
-                
+
             </ul>
         </span>
-    
 
-    
-    
+
+
+
         <span class="article-wordcount article-meta-item">
             <i class="fas fa-file-word"></i>&nbsp;<span>1.1k Words</span>
         </span>
-    
-    
+
+
         <span class="article-min2read article-meta-item">
             <i class="fas fa-clock"></i>&nbsp;<span>4 Mins</span>
         </span>
-    
-    
+
+
 </div>
 
                         </div>
                     </div>
                 </div>
-            
+
 
             <div class="article-content keep-markdown-body">
-                
+
 
                 <blockquote>
 <p>字符串匹配算法半壁江山之KMP算法。</p>
@@ -314,25 +314,25 @@
 
             </div>
 
-            
 
-            
+
+
                 <ul class="post-tags-box">
-                    
-                        <li class="tag-item">
-                            <a href="/old.site/blog/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2/">#字符串</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            
 
-            
+                        <li class="tag-item">
+                            <a href="/blog/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2/">#字符串</a>&nbsp;
+                        </li>
+
+                </ul>
+
+
+
                 <div class="article-nav">
-                    
+
                         <div class="article-prev">
                             <a class="prev"
                                rel="prev"
-                               href="/old.site/blog/2021/11/02/0031-string_matching_automaton/"
+                               href="/blog/2021/11/02/0031-string_matching_automaton/"
                             >
                             <span class="left arrow-icon flex-center">
                               <i class="fas fa-chevron-left"></i>
@@ -343,12 +343,12 @@
                             </span>
                             </a>
                         </div>
-                    
-                    
+
+
                         <div class="article-next">
                             <a class="next"
                                rel="next"
-                               href="/old.site/blog/2021/10/27/0029-APUE_chapter1/"
+                               href="/blog/2021/10/27/0029-APUE_chapter1/"
                             >
                             <span class="title flex-center">
                                 <span class="post-nav-title-item">APUE学习笔记00——UNIX基础</span>
@@ -359,14 +359,14 @@
                             </span>
                             </a>
                         </div>
-                    
-                </div>
-            
 
-            
+                </div>
+
+
+
         </div>
 
-        
+
             <div class="toc-content-container">
                 <div class="post-toc-wrap">
     <div class="post-toc">
@@ -375,64 +375,64 @@
 </div>
 
             </div>
-        
+
     </div>
 </div>
 
 
-                
+
             </div>
 
         </div>
 
         <div class="page-main-content-bottom">
-            
+
 <footer class="footer">
     <div class="info-container">
-        
+
             <div class="site-total-word-count">
                 Total Words:  214.6k |
                 Total posts:  57
             </div>
-        
+
         <div class="copyright-info info-item">
             &copy;
-            
+
                 <span>2019</span> -
-            
+
             2023
-            
-                &nbsp;<a href="/old.site/blog">Xilong Yang</a>
-            
+
+                &nbsp;<a href="/blog">Xilong Yang</a>
+
         </div>
-        
-        
-        
-        
+
+
+
+
     </div>
 </footer>
 
         </div>
     </div>
 
-    
+
         <div class="post-tools">
             <div class="post-tools-container">
     <ul class="tools-list">
         <!-- TOC aside toggle -->
-        
+
             <li class="tools-item flex-center toggle-show-toc">
                 <i class="fas fa-list"></i>
             </li>
-        
+
 
         <!-- go comment -->
-        
+
     </ul>
 </div>
 
         </div>
-    
+
 
     <div class="right-bottom-side-tools">
         <div class="side-tools-container">
@@ -450,13 +450,13 @@
         </li>
 
         <!-- rss -->
-        
 
-        
+
+
             <li class="tools-item tool-scroll-to-top flex-center">
                 <i class="fas fa-arrow-up"></i>
             </li>
-        
+
 
         <li class="tools-item tool-scroll-to-bottom flex-center">
             <i class="fas fa-arrow-down"></i>
@@ -467,7 +467,7 @@
         <li class="tools-item tool-toggle-show flex-center">
             <i class="fas fa-cog fa-spin"></i>
         </li>
-        
+
     </ul>
 </div>
 
@@ -478,7 +478,7 @@
 </div>
 
 
-    
+
         <div class="search-pop-overlay">
     <div class="popup search-popup">
         <div class="search-header">
@@ -507,58 +507,58 @@
     </div>
 </div>
 
-    
+
 
 </main>
 
 
 
 
-<script src="/old.site/blog/js/utils.js"></script>
+<script src="/blog/js/utils.js"></script>
 
-<script src="/old.site/blog/js/main.js"></script>
+<script src="/blog/js/main.js"></script>
 
-<script src="/old.site/blog/js/header-shrink.js"></script>
+<script src="/blog/js/header-shrink.js"></script>
 
-<script src="/old.site/blog/js/back2top.js"></script>
+<script src="/blog/js/back2top.js"></script>
 
-<script src="/old.site/blog/js/dark-light-toggle.js"></script>
+<script src="/blog/js/dark-light-toggle.js"></script>
 
-<script src="/old.site/blog/js/page-changed.js"></script>
-
-
-
-
-
-    
-<script src="/old.site/blog/js/local-search.js"></script>
+<script src="/blog/js/page-changed.js"></script>
 
 
 
 
-    
-<script src="/old.site/blog/js/code-block.js"></script>
+
+
+<script src="/blog/js/local-search.js"></script>
+
+
+
+
+
+<script src="/blog/js/code-block.js"></script>
 
 
 
 
 
 <div class="post-scripts">
-    
-        
-<script src="/old.site/blog/js/post-helper.js"></script>
 
-        
-            
-<script src="/old.site/blog/js/libs/anime.min.js"></script>
 
-        
-        
-            
-<script src="/old.site/blog/js/toc.js"></script>
+<script src="/blog/js/post-helper.js"></script>
 
-        
-    
+
+
+<script src="/blog/js/libs/anime.min.js"></script>
+
+
+
+
+<script src="/blog/js/toc.js"></script>
+
+
+
 </div>
 
 

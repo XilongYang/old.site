@@ -5,7 +5,7 @@ var cmd_set = ["ls", "cd", "cat", "screenfetch"
     , "uname", "clear", "help", "exit", "reboot"];
 
 function init() {
-    
+
 }
 
 function read_cmd(event){
@@ -21,7 +21,7 @@ function read_cmd(event){
         cmd_indx--;
         cur_cmd.value = cmd_his[cmd_indx];
         cur_cmd.setSelectionRange(cur_cmd.length, cur_cmd.length);
-    } 
+    }
     // next_cmd
     if (event.keyCode == 40 && cmd_indx < cmd_his.length) {
         cmd_indx++;
@@ -30,7 +30,7 @@ function read_cmd(event){
             return;
         }
         cur_cmd.value = cmd_his[cmd_indx];
-    } 
+    }
 
     // complete_cmd
     if (event.keyCode == 9) {
@@ -75,9 +75,9 @@ function read_cmd(event){
         msg.innerHTML = "Rebooting system...";
 
         setTimeout(() => {
-            window.location.replace("/old.site/components/xinux/boot/bootloader");
+            window.location.replace("/components/xinux/boot/bootloader");
         }, 1500);
-        
+
     } else {
         msg.innerHTML += result;
         if (result != "") {

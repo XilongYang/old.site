@@ -39,7 +39,7 @@ function RunXinux() {
     var loader = document.getElementById("loader");
     loader.style.display = 'inline';
     loader.addEventListener('animationend', function(){
-        window.location.replace("/old.site/components/xinux/bin/xiell");
+        window.location.replace("/components/xinux/bin/xiell");
     });
 }
 
@@ -48,8 +48,8 @@ function AboutMe() {
 }
 
 var selectedMenuEntry = 0;
-var menuEntrys = [ 
-    new Entry(new Icon(IconTemplate.IMG, "/old.site/res/xinux.svg"), EntryTemplate.SELECTED, "Run Xinux"
+var menuEntrys = [
+    new Entry(new Icon(IconTemplate.IMG, "/res/xinux.svg"), EntryTemplate.SELECTED, "Run Xinux"
       , "Xinux: a Unix-like operating system simulation."
       , RunXinux)
     , new Entry(new Icon(IconTemplate.MATERIAL_ICON, "person"), EntryTemplate.NORMAL, "About Author"
@@ -86,7 +86,7 @@ function SetSelectEntry(e) {
     for (var i = 0; i < menuEntrys.length; ++i) {
         var e = menuEntrys[i];
         if (targetData == e.content) {
-            offset = i - selectedMenuEntry; 
+            offset = i - selectedMenuEntry;
             break;
         }
     }
@@ -98,10 +98,10 @@ function SetSelectEntry(e) {
     }
 }
 
-function InitBootloader() { 
+function InitBootloader() {
     UpdateMenuEntry();
     var body = document.getElementsByTagName("body")[0];
-    body.addEventListener('keydown', DealKey); 
+    body.addEventListener('keydown', DealKey);
     sessionStorage.setItem("bootTime", Date.now());
 }
 
